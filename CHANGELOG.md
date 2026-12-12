@@ -2,6 +2,14 @@
 
 Notable changes, newest first. Versions follow [semantic versioning](https://semver.org).
 
+## [0.1.2] - 2026-12-05
+
+Maintenance release, no change in behaviour.
+
+### Security
+
+- Updated clipboard-win to 5.4.3, because 5.4.1 was yanked.
+
 ## [0.1.1] - 2026-09-08
 
 Everything here was found by looking at the program rather than at the code.
@@ -52,5 +60,6 @@ First release.
 - Not code signed yet, so SmartScreen warns on first run
 - No keyboard hook and no network code, by design
 
+[0.1.2]: https://github.com/Talkdedsec/tlk-wsmf/releases/tag/v0.1.2
 [0.1.1]: https://github.com/Talkdedsec/tlk-wsmf/releases/tag/v0.1.1
 [0.1.0]: https://github.com/Talkdedsec/tlk-wsmf/releases/tag/v0.1.0
